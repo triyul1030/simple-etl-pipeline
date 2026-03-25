@@ -1,0 +1,19 @@
+Submission ETL Pipeline - Fashion Studio Dicoding
+
+Nama Proyek : Simple ETL Pipeline
+Sumber Data : https://fashion-studio.dicoding.dev/
+Jumlah Halaman : 50 halaman
+Output : products.csv
+
+Struktur Proyek:
+- utils/extract.py   → Tahapan Extract (scraping web)
+- utils/transform.py → Tahapan Transform (pembersihan & konversi data)
+- utils/load.py      → Tahapan Load (simpan ke CSV)
+- main.py            → Orchestrator pipeline E → T → L
+- tests/             → Unit test untuk setiap modul ETL
+- requirements.txt   → Daftar dependency proyek
+
+Cara Menjalankan:
+1. Install dependencies: pip install -r requirements.txt
+2. Jalankan pipeline: python main.py
+3. Jalankan unit test: pytest tests/ -v
